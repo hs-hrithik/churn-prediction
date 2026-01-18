@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+</head>
+
+<body>
+    <h1>Form Validation</h1>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" id="name" placeholder="Name" required><br><br>
+
+        <label>Username:</label>
+        <input type="text" id="username" placeholder="Username"><br><br>
+
+        <label>Password:</label>
+        <input type="password" id="pass" placeholder="Password"><br><br>
+
+        <label>Re-type Password:</label>
+        <input type="password" id="repass" placeholder="Re-type Password"><br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <label>Programming skills:</label><br>
+        <input type="checkbox" name="skills" value="Java"> Java
+        <input type="checkbox" name="skills" value="Android"> Android
+        <input type="checkbox" name="skills" value="Ruby"> Ruby
+        <input type="checkbox" name="skills" value=".Net"> .Net
+        <br><br>
+
+        <label>Contact no:</label>
+        <input type="number" id="Contact" placeholder="Contact no"><br><br>
+
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Email"><br><br>
+
+        <label for="College">College:</label>
+        <select name="College" id="College">
+            <option value="">Select college</option>
+            <option value="DRMC">DRMC</option>
+            <option value="ACC">ACC</option>
+            <option value="MUVC">MUVC</option>
+            <option value="DCC">DCC</option>
+        </select>
+        <br><br>
+
+        <button onclick="validateForm()">Submit</button>
+    </form>
+    <script>
+function validateForm() {
+        let name = document.getElementById("name").value;
+        let username = document.getElementById("username").value;
+        let pass = document.getElementById("pass").value;
+        let repass = document.getElementById("repass").value;
+        let Contact = document.getElementById("Contact").value;
+        let gender = document.querySelector('input[name="gender"]:checked');
+        if (name === " ") {
+            alert("Name Cannot be empty!!");
+            return false;
+        }
+        if (username === " " || /\s/.test(username)) {
+            alert("Username is not Right");
+            return false;
+        }
+        if (pass < 8 || pass > 32) {
+            alert("Give coorectly");
+            return false;
+        }
+        if (pass !== repass) {
+            alert("Passwords do not match!");
+            return false;
+        }
+        if (!/^\d+$/.test(contact)) {
+            alert("Contact number must contain digits only!");
+            return false;
+        } 
+    }
+    </script>
+</body>
+
+</html>

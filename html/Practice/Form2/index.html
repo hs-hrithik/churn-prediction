@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <h3>Form Validadion</h3>
+
+    <form>
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name" required>
+        </div>
+        <div>
+            <label for="uname">Username:</label>
+            <input type="text" name="uname" id="uname" required>
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password">
+        </div>
+        <div>
+            <label for="repassword">Re-type password:</label>
+            <input type="password" name="repassword" id="repassword">
+        </div>
+        <div>
+            <label for="gender">Gender:</label>
+            <input type="radio" name="gender" id="gender" value="male">male
+            <input type="radio" name="gender" id="gender" value="female">Female
+        </div>
+        <div>
+            <label for="skill">Programming skills:</label>
+            <input type="checkbox" name="skill" id="skill" value="java">Java
+            <input type="checkbox" name="skill" id="skill" value="android">Android
+            <input type="checkbox" name="skill" id="skill" value="ruby">Ruby
+            <input type="checkbox" name="skill" id="skill" value=".net">.Net
+        </div>
+        <div>
+            <label for="contact">Contact no:</label>
+            <input type="number" name="contact" id="contact">
+        </div>
+        <div>
+            <label for="mail">Email:</label>
+            <input type="email" name="mail" id="mail">
+        </div>
+        <div>
+            <label for="college">College :</label>
+            <select name="Select college">
+                <option value="diu">DIU</option>
+                <option value="buet">BUET</option>
+                <option value="du">DU</option>
+                <option value="nsu">NSU</option>
+                <option value="brac">BRAC</option>
+            </select>
+        </div>
+        <div>
+            <button>Submit</button>
+        </div>
+    </form>
+    
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Registration Form</h2>
+
+    <form>
+        <div class="container"></div>
+
+        <div>
+            <label for="fullname">FullName : </label> 
+            <input type="text" name="fullname" id="fullname" required>
+        </div> <br>
+
+        <div>
+            <label for="email">Email : </label> 
+            <input type="email" name="email" id="email">
+        </div> <br>
+
+        <div>
+            <label for="password">Password : </label> 
+            <input type="password" name="password" id="password">
+        </div> <br>
+
+        <div>
+            <label for="dob">Date of Birth : </label> 
+            <input type="date" name="dob" id="dob">
+        </div> <br>
+
+        <div>
+            <label for="photo">Choose your photo : </label> 
+            <input type="file" name="photo" id="photo">
+        </div> <br>
+
+        <div>
+            <label for="gender">Gender : </label> 
+            <input type="radio" name="gender" id="gender" value="male">Male
+            <input type="radio" name="gender" id="gender" value="female">Female
+        </div> <br>
+
+        <div>
+            <label for="religion">Religion : </label> 
+            <input type="checkbox" name="religion" id="hindu" value="hindu">Hindu
+            <input type="checkbox" name="religion" id="muslim" value="muslim">Muslim
+        </div> <br>
+
+        <div>
+            <label for="department">Department :</label>
+            <select name="department">
+                <option value="cse">CSE</option>
+                <option value="swe">SWE</option>
+                <option value="mct">MCT</option>
+                <option value="tex">TEX</option>
+                <option value="eng">ENG</option>
+            </select>
+        </div><br>
+
+        <div>
+
+            <label for="message">Message</label><br>
+            <textarea cols="50" rows="12"></textarea>
+
+        </div>
+
+        <div>
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+        </div>
+        
+        </div>
+
+    </form>
+
+    <script src="html\Practice\Form\script.js"></script>
+
+
+    
+</body>
+</html>
